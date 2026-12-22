@@ -1,0 +1,953 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怡院舂_岭南老宅院落空间更新_香山石岐传统民居</title>
+<meta name="description" content="怡院舂是位于广东中山石岐的岭南老宅院落空间更新品牌，专注老宅修复、院落礼序、舂米工坊与慢生活体验，提供院落参访、匠人课程与年度驻院计划。">
+<meta name="keywords" content="怡院舂,岭南老宅,院落更新,香山石岐,传统民居">
+<link rel="canonical" href="https://www.yiyuanchong.example/">
+<meta property="og:title" content="怡院舂｜岭南老宅院落空间更新">
+<meta property="og:description" content="怡院舂专注岭南老宅院落空间更新，以舂米工坊、青砖天井、趟栊门与骑楼走廊，重现香山石岐的传统居住礼序。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#23302c;
+  --ink-soft:#4b5a55;
+  --jade:#1f6f5c;
+  --jade-deep:#155043;
+  --jade-light:#e7f2ee;
+  --clay:#b3663a;
+  --clay-light:#f7e9e0;
+  --paper:#f4f7f5;
+  --line:#d6e2dd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,111,92,.10);
+  --shadow-lg:0 18px 50px rgba(21,80,67,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--jade-deep);text-decoration:none}
+a:hover{color:var(--clay)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--clay);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.3;letter-spacing:.5px;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4.2vw,3rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1rem,4vw,2.2rem)}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;position:relative}
+.section--alt{background:var(--white)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--jade);
+  background:var(--jade-light);padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600;
+}
+.lead{color:var(--ink-soft);font-size:1.03rem;max-width:62ch}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--jade-deep);letter-spacing:2px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--jade),var(--jade-deep));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;font-weight:700;
+}
+.site-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500;transition:.22s;
+}
+.site-nav a:hover{background:var(--jade-light);color:var(--jade-deep)}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:1.05rem;color:var(--jade-deep);cursor:pointer;line-height:1.2;
+}
+.nav-toggle:hover{background:var(--jade-light)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% 18%,rgba(179,102,58,.16),transparent 60%),
+    linear-gradient(160deg,#e8f3ef 0%,#f4f7f5 55%,#eef4f1 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1 span{color:var(--jade-deep)}
+.hero .tagline{font-size:1.06rem;color:var(--ink-soft);margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:600;font-family:inherit;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--jade);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--jade-deep);transform:translateY(-2px);box-shadow:var(--shadow-lg);color:#fff}
+.btn-ghost{background:var(--white);color:var(--jade-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--jade);transform:translateY(-2px);color:var(--jade-deep)}
+.btn-clay{background:var(--clay);color:#fff}
+.btn-clay:hover{background:#97522d;color:#fff;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.4rem}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .9rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--jade-deep)}
+.stat small{color:var(--ink-soft);font-size:.82rem;letter-spacing:.5px}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7)}
+.hero-note{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:var(--white);border-radius:12px;
+  padding:.7rem .95rem;box-shadow:var(--shadow-lg);font-size:.84rem;color:var(--ink-soft);max-width:70%;
+  border-left:4px solid var(--clay);
+}
+.hero-note strong{color:var(--jade-deep);display:block;font-size:.95rem}
+
+/* cards grid */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bfd6ce}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--jade-light);color:var(--jade-deep);font-size:1.2rem;margin-bottom:.9rem;font-weight:700;
+}
+
+/* two column text */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow)}
+.figure-caption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;text-align:center}
+.quote{
+  background:var(--clay-light);border-radius:var(--radius);padding:1.3rem 1.5rem;
+  border-left:5px solid var(--clay);color:#6d3a1e;font-size:.98rem;
+}
+.quote strong{color:#5a2f18}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--jade);color:var(--jade-deep)}
+.chip.active{background:var(--jade);border-color:var(--jade);color:#fff;font-weight:600}
+.search-box{position:relative;flex:1;min-width:200px;max-width:300px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--white);font-family:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box::before{content:"🔍";position:absolute;left:.7rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:1.6rem;font-size:.95rem}
+
+/* card with media */
+.media-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.media-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.media-card:hover img{transform:scale(1.05)}
+.media-body{padding:1.2rem 1.3rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.media-body p{flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.8rem}
+.tag{font-size:.75rem;background:var(--jade-light);color:var(--jade-deep);padding:.15rem .6rem;border-radius:6px;font-weight:600}
+.tag--clay{background:var(--clay-light);color:#8a4a24}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.34rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--jade);color:var(--jade-deep);background:var(--jade-light)}
+.icon-btn.liked{background:var(--clay-light);border-color:var(--clay);color:#8a4a24;font-weight:600}
+.icon-btn.saved{background:var(--jade-light);border-color:var(--jade);color:var(--jade-deep);font-weight:600}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:13px;height:13px;border-radius:50%;
+  background:var(--white);border:3px solid var(--jade);
+}
+.timeline time{font-size:.82rem;color:var(--clay);font-weight:700;letter-spacing:1px}
+.timeline h3{margin:.25rem 0 .35rem;font-size:1.05rem}
+.timeline p{color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--jade-light)}
+.faq-q .marker{color:var(--jade);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .marker{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0}
+
+/* footer */
+.site-footer{background:var(--jade-deep);color:#dcece6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:1px}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#c7e2d8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#a9c8be;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  background:var(--jade);color:#fff;border:none;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.28s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--jade-deep);transform:translateY(-3px)}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,45,39,.55);z-index:95;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--white);border-radius:18px;max-width:440px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.8rem;color:var(--jade-deep)}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal .form-row{margin-bottom:.8rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:.28rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-family:inherit;font-size:.9rem;color:var(--ink);
+  background:var(--paper);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--jade)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* animations */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsiveness */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-note{position:static;max-width:100%;margin-top:.9rem;left:auto;bottom:auto}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);padding:.6rem clamp(1rem,4vw,2.2rem) 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:100%}
+}
+@media (max-width:420px){
+  .logo{font-size:1.1rem}
+  .logo-mark{width:33px;height:33px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"怡院舂",
+  "alternateName":"怡院舂岭南院落空间更新",
+  "url":"https://www.yiyuanchong.example/",
+  "description":"怡院舂专注广东中山石岐岭南老宅院落空间更新，提供老宅修复、院落礼序、舂米工坊与慢生活驻院体验。",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"石岐街道孙文中路 18 号",
+    "addressLocality":"中山市",
+    "addressRegion":"广东省",
+    "addressCountry":"CN"
+  },
+  "telephone":"+86-760-000-0000",
+  "email":"hello@yiyuanchong.example",
+  "sameAs":["https://www.yiyuanchong.example"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="怡院舂 首页">
+      <span class="logo-mark" aria-hidden="true">舂</span>
+      <span>怡院舂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌缘起</a></li>
+        <li><a href="#spaces">院落空间</a></li>
+        <li><a href="#programs">驻院计划</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">到访预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">岭南老宅 · 院落更新</span>
+        <h1>怡院舂，让<span>香山石岐</span>的老宅重新学会呼吸</h1>
+        <p class="tagline">一座院落，一杵舂米，一进天光。怡院舂以传统岭南居住礼序为骨架，把青砖、趟栊门、天井与骑楼走廊重新梳理成可以行走、可以停留、可以参与的生活现场。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">查看驻院计划</a>
+          <a class="btn btn-ghost" href="#spaces">走进院落空间</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><small>座在册老宅</small></div>
+          <div class="stat"><b>3</b><small>条街巷院落</small></div>
+          <div class="stat"><b>5年</b><small>持续修缮记录</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=80" alt="怡院舂院落天井与青砖墙面，晨光沿檐口落入石阶" width="1200" height="800" loading="eager">
+        <figcaption class="hero-note">
+          <strong>舂米工坊 · 天井廊</strong>
+          石臼与谷粒的日常，是怡院舂院落里最有温度的客厅。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <span class="eyebrow">品牌缘起</span>
+      <h2>从一间闲置老屋，到一座会说话的院落</h2>
+      <p class="lead">怡院舂的名字来自两个字：怡，是居住者的心境；舂，是院落里最古老的节奏。我们相信，老宅真正需要的不是修得像新房子，而是把该留的留住，把该通的接通。</p>
+      <div class="split" style="margin-top:2.2rem">
+        <div>
+          <p>2019 年，团队在石岐一处近百年历史的青砖大屋前停下脚步。那时院落被改作仓库，天井被杂物填满，趟栊门的木榫松动得几乎推不动。我们花了八个月，只做了一件事——把院落重新打开：让天光落回地面，让穿堂风重新走过三进，让走廊还原成一条可以慢慢走的路。</p>
+          <p>这次修缮之后，怡院舂逐渐形成了自己的方法：先读地，再动砖。读地，是读老宅的地势、朝向、排水与通风；动砖，是尽量保留原构件，能用传统做法解决的，就不引入新材料。青砖墙面的风化痕迹、木梁上的旧榫眼、石阶被磨出的凹弧，都被我们视作院落的时间说明书。</p>
+          <p>如今的怡院舂，既是修复团队，也是一处开放的院落样本。来访者可以看到一座岭南老宅如何在当代生活中重新承担起"住、做、聚、藏"四种功能，也可以直接参与到舂米、晒谷、修瓦、拓印等日常劳作之中。</p>
+          <div class="quote">
+            <strong>我们的判断标准很简单：</strong>修缮完成后，老住户走进院子，应该能一眼认出"这还是我小时候那个屋"，同时又愿意在廊下多坐一会儿。
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519098901909-b1553a1190af?auto=format&fit=crop&w=1000&q=80" alt="岭南老宅青砖墙与木质门窗的修缮细节" width="1000" height="750" loading="lazy">
+          <figcaption class="figure-caption">青砖墙面与旧木门窗，按原形制做局部替换与加固</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="spaces">
+    <div class="wrap">
+      <span class="eyebrow">院落空间</span>
+      <h2>怡院舂的六种空间，六种停留方式</h2>
+      <p class="lead">我们按照岭南大屋原本的进深关系安排空间功能，不额外制造隔断，也不把院子改成展厅。每一处空间都保留了日常使用的可能性。</p>
+      <div class="grid grid-3" style="margin-top:2.2rem">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">门</div>
+          <h3>趟栊门厅</h3>
+          <p>三樘趟栊按旧法重配木榫，保留推拉时的木质摩擦声。门厅不设前台，放一张长条木凳，作为进入院落的过渡与卸下外衣的地方。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">井</div>
+          <h3>天井与明堂</h3>
+          <p>天井保持敞口，地面以旧青砖重铺，排水沟通向暗渠。雨水落下的路径被还原成院落的声音景致，明堂则用作日常聚集与小型分享。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">舂</div>
+          <h3>舂米工坊</h3>
+          <p>整块花岗岩凿成的石臼与木杵仍在院中可用。每周安排半日舂米体验，从谷粒到米粒的过程，也是怡院舂最核心的叙事现场。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">廊</div>
+          <h3>骑楼走廊</h3>
+          <p>走廊宽度按原尺度复原，可遮阳避雨，也是院落里最长的展示面。旧照片、测绘图纸与修缮记录沿廊排开，形成一条行走的档案。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">灶</div>
+          <h3>灶间与厨房</h3>
+          <p>保留柴火灶台的外形，内部做现代重整。灶间承担日常烹饪与节气食俗活动，是院落里烟火气最集中的位置。</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">阁</div>
+          <h3>阁楼藏室</h3>
+          <p>阁楼设置防潮与通风，用来存放修缮中替换下的旧构件。每一块砖瓦、每一扇旧窗都有编号，成为可查阅的院落材料库。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="programs">
+    <div class="wrap">
+      <span class="eyebrow">驻院计划</span>
+      <h2>可参与的院落项目</h2>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="项目标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="工坊">工坊</button>
+          <button class="chip" data-filter="夜游">夜游</button>
+          <button class="chip" data-filter="研学">研学</button>
+          <button class="chip" data-filter="驻留">驻留</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索项目，如 舂米 / 拓印 / 夜游" aria-label="搜索驻院项目">
+        </div>
+      </div>
+      <div class="grid grid-3" id="programGrid">
+
+        <article class="card media-card reveal" data-tag="工坊" data-keywords="舂米 石臼 谷粒 工坊">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="怡院舂舂米工坊中木杵与石臼的半日体验" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">工坊</span><span class="tag tag--clay">半日</span></div>
+            <h3>舂米半日工坊</h3>
+            <p>从簸谷、浸米到舂捣，完整走一遍米粒的前半生。适合家庭与小型团体，结束后可将当日舂出的米带回家。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128" aria-label="为舂米半日工坊点赞">♥ <span>128</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏舂米半日工坊">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tag="夜游" data-keywords="夜游 灯影 骑楼 走廊">
+          <img src="https://images.unsplash.com/photo-1517816743773-6e0fd518b4a6?auto=format&fit=crop&w=900&q=80" alt="夜间怡院舂骑楼走廊灯影与青砖墙面的院落夜景" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">夜游</span><span class="tag tag--clay">2小时</span></div>
+            <h3>院落夜游与灯影</h3>
+            <p>日落后开灯，天井、走廊、灶间依次亮起。讲解以院落的排水与通风为线索，听一段关于岭南暑热的老故事。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96" aria-label="为院落夜游与灯影点赞">♥ <span>96</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏院落夜游与灯影">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tag="研学" data-keywords="研学 测绘 图纸 修缮">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="怡院舂研学活动中老宅测绘图纸与手绘记录" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">研学</span><span class="tag tag--clay">一日</span></div>
+            <h3>老宅测绘研学</h3>
+            <p>用卷尺、水准仪与手绘，记录一座院落的尺寸与现状。面向建筑、设计、文保方向的学生与从业者。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74" aria-label="为老宅测绘研学点赞">♥ <span>74</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏老宅测绘研学">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tag="工坊" data-keywords="拓印 砖雕 拓片 工坊">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="怡院舂砖雕拓印工坊中纸墨与雕花砖的拓片制作" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">工坊</span><span class="tag tag--clay">半日</span></div>
+            <h3>砖雕拓印工坊</h3>
+            <p>以院内旧砖雕为母本，学习上纸、上墨与揭纸。拓片可带走，是怡院舂最受亲子欢迎的项目之一。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="112" aria-label="为砖雕拓印工坊点赞">♥ <span>112</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏砖雕拓印工坊">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tag="驻留" data-keywords="驻留 写生 摄影 长期">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" alt="怡院舂驻留计划中创作者在院内写生与记录" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">驻留</span><span class="tag tag--clay">7–14天</span></div>
+            <h3>创作者驻院计划</h3>
+            <p>面向写作者、摄影者、手艺人开放短期驻留。提供一间可住可工作的房间，以及一间必须自己动手整理的院子。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="58" aria-label="为创作者驻院计划点赞">♥ <span>58</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏创作者驻院计划">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card media-card reveal" data-tag="夜游" data-keywords="夜谈 分享 节气 院落">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=80" alt="怡院舂夜谈分享会中人物围坐天井交谈" width="900" height="560" loading="lazy">
+          <div class="media-body">
+            <div class="tags"><span class="tag">夜游</span><span class="tag tag--clay">周五</span></div>
+            <h3>节气夜谈</h3>
+            <p>每月两场，围绕节气食俗与老宅生活展开分享。座位有限，天井里坐满就开窗，风声也算参与者。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="83" aria-label="为节气夜谈点赞">♥ <span>83</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏节气夜谈">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的项目，换个关键词试试，例如“工坊”“夜游”或“舂米”。</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="wrap">
+      <span class="eyebrow">修缮手记</span>
+      <h2>一座院落的五年时间线</h2>
+      <div class="grid grid-2" style="margin-top:2rem">
+        <div>
+          <p class="lead">修缮不是一次性的工程，而是一段持续记录。以下时间线摘录自怡院舂的院落档案，记录了从勘察到开放的几个关键节点。</p>
+          <figure style="margin-top:1.4rem">
+            <img src="https://images.unsplash.com/photo-1504615755583-2916b52192a3?auto=format&fit=crop&w=1000&q=80" alt="怡院舂老宅修缮期间的青砖与木构件堆放场景" width="1000" height="700" loading="lazy">
+            <figcaption class="figure-caption">修缮期间编号码放的原构件，用于原位复用</figcaption>
+          </figure>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time datetime="2019-05">2019.05</time>
+            <h3>初次勘察与现状测绘</h3>
+            <p>完成三进院落整体测绘，记录墙体倾斜、木梁腐朽与排水堵塞情况，形成第一份院落档案。</p>
+          </li>
+          <li>
+            <time datetime="2020-03">2020.03</time>
+            <h3>天井清障与排水连通</h3>
+            <p>清除天井填埋物，重新疏通暗渠，恢复院落原有的雨水路径，为后续墙体加固提供条件。</p>
+          </li>
+          <li>
+            <time datetime="2021-09">2021.09</time>
+            <h3>趟栊门与木窗原法重配</h3>
+            <p>按旧榫卯形制重配三樘趟栊，替换腐朽木料，保留原有门框与门槛石。</p>
+          </li>
+          <li>
+            <time datetime="2023-04">2023.04</time>
+            <h3>舂米工坊落成</h3>
+            <p>整理院中旧石臼与木杵，配齐谷筛与簸箕，第一次恢复院落里的舂米劳作。</p>
+          </li>
+          <li>
+            <time datetime="2025-06">2025.06</time>
+            <h3>院落档案墙对外开放</h3>
+            <p>骑楼走廊设置院落档案墙，公开展出测绘图纸、修缮照片与编号构件，接受公众查阅。</p>
+          </li>
+          <li>
+            <time datetime="2026-12">2026.12</time>
+            <h3>年度驻院计划启动</h3>
+            <p>面向写作者与手艺人的驻院计划正式启动，怡院舂开始承担长期研究与交流的角色。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <span class="eyebrow">动态资讯</span>
+      <h2>怡院舂近期动态</h2>
+      <div class="grid grid-4" style="margin-top:2rem">
+        <article class="card reveal">
+          <span class="tag">院落</span>
+          <h3 style="margin-top:.7rem">天井排水复检完成</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem">雨季前完成全部暗渠清淤，天井积水时间缩短至十分钟以内。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag tag--clay">工坊</span>
+          <h3 style="margin-top:.7rem">舂米工坊增至每周三场</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem">应参与者反馈，增开周三、周六、周日三个半日场次。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag">学术</span>
+          <h3 style="margin-top:.7rem">测绘图纸入库电子化</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem">五年累积图纸完成扫描归档，可在院落档案墙申请查阅。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tag tag--clay">驻院</span>
+          <h3 style="margin-top:.7rem">首期驻院创作者名单公布</h3>
+          <p style="color:var(--ink-soft);font-size:.92rem">六位创作者将在冬季入驻，主题聚焦岭南日常器物与院落声音。</p>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=80" alt="怡院舂院落廊道与种植绿植的角落" width="1000" height="680" loading="lazy">
+          <figcaption class="figure-caption">走廊角落保留的老水缸，如今种着院里的薄荷</figcaption>
+        </figure>
+        <div>
+          <h3>在怡院舂，慢是一种具体的时间</h3>
+          <p>很多人第一次来，会问院子有多大。其实不大：三进两院，走完不到五分钟。但几乎所有人都会待得比预计久，因为总有事情会发生——谷粒从石臼里被倒出来，雨水顺着瓦当落进天井，灶间的火要等一会儿才旺。</p>
+          <p>怡院舂不提供"打卡式"的参访。我们更希望来访者带着具体的目的来：学一样手艺、看一段结构、参与一次劳作，或者只是坐在廊下的木凳上，看光一寸一寸移过地面。院落的价值，往往在第二个小时之后才显现出来。</p>
+          <p>如果你也相信老宅可以继续居住、继续生产、继续被使用，欢迎关注怡院舂的动态，或直接预约一次到访。</p>
+          <a class="btn btn-clay" href="#contact">预约到访</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="faq">
+    <div class="wrap" style="max-width:880px">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于怡院舂的常见问题</h2>
+      <div style="margin-top:1.8rem" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怡院舂为什么叫"舂"？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>舂指用木杵在石臼里捣谷去皮的动作。怡院舂的院落里保留了一套完整的石臼与木杵，日常仍在使用。我们借"舂"这个字，提醒自己老宅的核心是生活劳作，而不是静态展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">到访需要预约吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>需要。院落空间有限，平日以预约参观与小团活动为主，周末工坊名额会提前一周放出。建议通过页面下方表单或邮件预约，我们会回复可到访时段。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怡院舂接受老宅修缮委托吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>接受，但每年只承接少量项目，以确保每个项目都有足够时间做勘察与记录。委托前需要提供房屋基本资料，我们会先安排一次现场踏勘，再判断是否适合作系统性修缮。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">工坊适合带孩子参加吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>舂米与拓印两类工坊都欢迎 6 岁以上儿童参加，需由成人陪同。涉及明火与湿滑地面的环节，现场会有工作人员引导，请听从安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">驻院计划如何申请？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>驻院计划面向创作者与研究者，需提交一份 500 字左右的工作计划，说明驻院期间打算在院落里做什么。每期放出 4 至 6 个名额，评审周期约两周。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <span class="eyebrow">到访预约</span>
+      <h2>来院落坐一坐</h2>
+      <div class="split" style="margin-top:2rem">
+        <div>
+          <p class="lead">怡院舂位于广东中山石岐老城，围绕三进院落展开。无论你想来参加一次舂米工坊，还是只想安静地看一会儿院落，都可以先通过下面这些方式联系我们。</p>
+          <div class="grid grid-2" style="margin-top:1.4rem">
+            <div class="card">
+              <h3>院落地址</h3>
+              <p>广东省中山市石岐街道孙文中路 18 号<br>到访请提前预约，院落有独立入口。</p>
+            </div>
+            <div class="card">
+              <h3>联络方式</h3>
+              <p>邮箱：hello@yiyuanchong.example<br>电话：0760-000-0000<br>开放时间：周二至周日 10:00–18:00</p>
+            </div>
+          </div>
+          <div class="hero-actions" style="margin-top:1.4rem">
+            <button class="btn btn-primary" id="openSignup">填写到访预约</button>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=80" alt="怡院舂院落入口处的青砖照壁与木质门扇" width="1000" height="720" loading="lazy">
+          <figcaption class="figure-caption">院落入口保留原有照壁，作为进入空间的缓冲</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>怡院舂</h4>
+        <p style="font-size:.88rem;color:#bcd8ce;max-width:34ch">岭南老宅院落空间更新品牌，在香山石岐以青砖、天井与舂米工坊，重现传统居住礼序与日常劳作。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">品牌缘起</a></li>
+          <li><a href="#spaces">院落空间</a></li>
+          <li><a href="#programs">驻院计划</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#programs">工坊预约</a></li>
+          <li><a href="#news">驻院申请</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">到访预约</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系怡院舂</h4>
+        <ul>
+          <li>中山市石岐街道</li>
+          <li>hello@yiyuanchong.example</li>
+          <li>0760-000-0000</li>
+          <li>周二至周日 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 怡院舂 · 岭南老宅院落空间更新</span>
+      <span>青砖 · 天井 · 趟栊门 · 舂米工坊</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="signupMask" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal">
+    <h3 id="signupTitle">到访预约</h3>
+    <p>请留下联络方式与大致到访时间，我们会在两个工作日内回复确认。</p>
+    <div class="form-row">
+      <label for="nameInput">称呼</label>
+      <input id="nameInput" type="text" placeholder="如：陈先生" autocomplete="name">
+    </div>
+    <div class="form-row">
+      <label for="contactInput">邮箱或电话</label>
+      <input id="contactInput" type="text" placeholder="便于我们回复的联系方式">
+    </div>
+    <div class="form-row">
+      <label for="noteInput">到访说明</label>
+      <textarea id="noteInput" rows="3" placeholder="如：希望参加舂米工坊，两人同行，周六上午"></textarea>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSignup">取消</button>
+      <button class="btn btn-primary" id="submitSignup">提交预约</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#programGrid .media-card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || (tag === activeFilter);
+      var matchQuery = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('.like-btn') : null;
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest ? e.target.closest('.save-btn') : null;
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在个人清单查看');
+      }
+    }
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', (!isOpen) ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 预约弹窗 ---------- */
+  var mask = document.getElementById('signupMask');
+  var openBtn = document.getElementById('openSignup');
+  var closeBtn = document.getElementById('closeSignup');
+  var submitBtn = document.getElementById('submitSignup');
+
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('nameInput').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  submitBtn.addEventListener('click', function(){
+    var name = document.getElementById('nameInput').value.trim();
+    var contact = document.getElementById('contactInput').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    showToast('预约信息已收到，我们会尽快与您联系');
+    document.getElementById('nameInput').value = '';
+    document.getElementById('contactInput').value = '';
+    document.getElementById('noteInput').value = '';
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('页面链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url, done);
+      });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
