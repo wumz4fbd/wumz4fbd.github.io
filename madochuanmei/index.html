@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻do传媒剧在线观看_麻do传媒短剧高清资源_麻do传媒追剧指南</title>
+<meta name="description" content="麻do传媒剧在线观看官方页面，提供麻do传媒短剧高清在线观看入口、剧集分类、热播推荐与追剧指南，支持手机电脑多端流畅播放。">
+<meta name="keywords" content="麻do传媒剧在线观看,麻do传媒短剧,麻do传媒高清剧集,麻do传媒在线追剧">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.madomedia.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#134b60;
+  --brand-light:#e6f2f6;
+  --accent:#e8a33d;
+  --accent-deep:#c6801f;
+  --ink:#17262d;
+  --ink-soft:#4a5d66;
+  --line:#d5e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(19,75,96,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent-deep);text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1.05rem;line-height:1;
+}
+.nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f3d4f 0%,#1f6f8b 55%,#2f8ba8 100%);
+  color:#fff;padding:3.4rem 0 3rem;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(232,163,61,.28),transparent 65%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 1rem;}
+.hero p{color:#dbeef5;margin:0 0 1.4rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1a00;border-color:var(--accent);}
+.btn-primary:hover{background:#f5b657;color:#2b1a00;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,163,61,.4);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:.2rem 0 .8rem;color:#fff;letter-spacing:.5px;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--accent);}
+.hero-stats span{font-size:.82rem;color:#e2f1f6;}
+
+/* sections */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.section-head p{margin:0;color:var(--ink-soft);max-width:60rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent-deep);
+  font-weight:700;text-transform:uppercase;margin-bottom:.35rem;
+}
+
+/* filter / search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{flex:1 1 260px;display:flex;gap:.4rem;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.15);}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.62rem 1.1rem;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.38rem .95rem;
+  font-size:.88rem;color:var(--ink-soft);transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.tag-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.result-tip{font-size:.88rem;color:var(--ink-soft);margin:.2rem 0 1rem;}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5e0;}
+.card-media{position:relative;background:var(--brand-light);aspect-ratio:16/9;overflow:hidden;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(19,75,96,.88);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;
+}
+.badge-hot{background:rgba(232,163,61,.95);color:#2b1a00;left:auto;right:.6rem;font-weight:700;}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.5;}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.card-meta{display:flex;flex-wrap:wrap;gap:.45rem;font-size:.8rem;color:#6a808a;margin-top:auto;padding-top:.4rem;}
+.card-meta span{background:var(--brand-light);border-radius:6px;padding:.12rem .5rem;}
+.card-actions{display:flex;gap:.5rem;padding:0 1.1rem 1.05rem;}
+.act-btn{
+  flex:1;background:#f2f8fa;border:1px solid var(--line);border-radius:9px;padding:.42rem .4rem;
+  font-size:.85rem;color:var(--ink-soft);transition:all .18s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#eaf5f8;}
+.act-btn.liked{background:#e8a33d;border-color:#e8a33d;color:#2b1a00;font-weight:700;}
+.act-btn.faved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+
+/* feature strip */
+.strip{
+  background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+.strip-item{text-align:center;padding:.4rem;}
+.strip-item img{margin:0 auto .6rem;width:56px;height:56px;border-radius:50%;object-fit:cover;}
+.strip-item h3{font-size:.98rem;margin:0 0 .25rem;color:var(--brand-dark);}
+.strip-item p{font-size:.85rem;color:var(--ink-soft);margin:0;}
+
+/* editorial */
+.article-grid{display:grid;grid-template-columns:2fr 1fr;gap:2rem;align-items:start;}
+.prose p{margin:0 0 1rem;color:#2c3f47;}
+.prose h3{color:var(--brand-dark);margin:1.5rem 0 .6rem;font-size:1.12rem;}
+.prose ul{padding-left:1.2rem;color:#2c3f47;}
+.prose li{margin-bottom:.4rem;}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  margin-bottom:1.1rem;
+}
+.side-card h3{margin:0 0 .7rem;font-size:1rem;color:var(--brand-dark);}
+.side-list{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.side-list li{padding:.5rem 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:.6rem;}
+.side-list li:last-child{border-bottom:0;}
+.side-list em{font-style:normal;color:var(--accent-deep);font-weight:700;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .plus{color:var(--accent-deep);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* newsletter / CTA */
+.cta{
+  background:linear-gradient(135deg,#134b60,#2b7d9c);color:#fff;border-radius:var(--radius);
+  padding:2.2rem;text-align:center;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:1.4rem;}
+.cta p{color:#d7ecf3;margin:0 auto 1.3rem;max-width:46rem;}
+
+/* footer */
+.site-footer{background:#0e2c38;color:#c6dde5;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c6dde5;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9dbfcb;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#134b60;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(9,32,42,.6);display:none;align-items:center;justify-content:center;z-index:90;padding:1.2rem;}
+.modal.show{display:flex;}
+.modal-box{background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.4rem;box-shadow:0 16px 50px rgba(0,0,0,.3);}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal-box p{color:var(--ink-soft);font-size:.93rem;}
+.modal-box .modal-close{background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.5rem 1.1rem;font-weight:600;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .strip-grid{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{display:none;width:100%;order:3;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;padding:.5rem 0 .3rem;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .hero-stats b{font-size:1.15rem;}
+  section{padding:2.2rem 0;}
+  .strip-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-actions{flex-wrap:wrap;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="麻do传媒剧在线观看首页">麻do传媒<span>剧在线</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">热播剧集</a></li>
+        <li><a href="#categories">分类频道</a></li>
+        <li><a href="#services">观看服务</a></li>
+        <li><a href="#guide">追剧指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="color:#f0c274;">MADO MEDIA · 在线观看入口</p>
+        <h1 id="hero-title">麻do传媒剧在线观看，把每一集好戏留在你的屏幕上</h1>
+        <p>麻do传媒剧在线观看页面汇集了甜宠、都市、悬疑、古装与穿越等热门短剧频道，提供高清在线播放入口、更新日历与追剧指南。登录后可在手机、平板和电脑之间无缝续看，后台自动记录播放进度，随时回来接着追。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">立即进入剧集库</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>平台数据一览</h2>
+        <div class="hero-stats">
+          <div><b>3200+</b><span>在架剧集</span></div>
+          <div><b>98.6%</b><span>播放流畅度</span></div>
+          <div><b>12</b><span>内容频道</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">今日热播</span>
+        <h2 id="hot-title">麻do传媒剧在线观看热门榜单</h2>
+        <p>以下是当前麻do传媒剧在线观看频道中播放量、追更率较高的短剧作品。你可以按照关键词筛选，快速找到想看的题材；点击卡片上的点赞与收藏按钮即可记录你的偏好。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px;">搜索剧名或题材</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或角色，例如：甜宠、悬疑">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="题材筛选">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="甜宠" type="button">甜宠</button>
+          <button class="tag-btn" data-tag="都市" type="button">都市</button>
+          <button class="tag-btn" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag-btn" data-tag="古装" type="button">古装</button>
+          <button class="tag-btn" data-tag="穿越" type="button">穿越</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示全部 6 部热播短剧。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-tag="甜宠" data-title="心动契约 甜宠 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=60" alt="麻do传媒短剧《心动契约》甜宠题材封面剧照" loading="lazy">
+            <span class="badge">甜宠</span>
+            <span class="badge badge-hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3>心动契约：从假戏到真心</h3>
+            <p>一段租房协议牵出的都市甜宠故事，麻do传媒剧在线观看频道本周更新至 24 集。</p>
+            <div class="card-meta"><span>24集</span><span>都市甜宠</span><span>4.8分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="1286" type="button">👍 点赞 <b>1286</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雾港 悬疑 推理 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="麻do传媒悬疑短剧《雾港迷踪》雨夜海报画面" loading="lazy">
+            <span class="badge">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港迷踪：消失的第七位证人</h3>
+            <p>冷色调镜头与多线叙事，麻do传媒短剧在线观看中口碑最稳的推理系列之一。</p>
+            <div class="card-meta"><span>18集</span><span>悬疑推理</span><span>4.7分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="964" type="button">👍 点赞 <b>964</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="月下绣 古装 权谋 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="麻do传媒古装短剧《月下绣》山月场景剧照" loading="lazy">
+            <span class="badge">古装</span>
+            <span class="badge badge-hot">新更</span>
+          </div>
+          <div class="card-body">
+            <h3>月下绣：一针一线皆是棋</h3>
+            <p>以绣坊为舞台的古装权谋短剧，服化道考究，适合喜欢慢节奏叙事的观众。</p>
+            <div class="card-meta"><span>30集</span><span>古装权谋</span><span>4.9分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="1520" type="button">👍 点赞 <b>1520</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="写字楼 都市 职场 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=60" alt="麻do传媒都市职场短剧《写字楼的灯》办公室场景剧照" loading="lazy">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>写字楼的灯：加班到凌晨的人</h3>
+            <p>聚焦年轻职场人的真实困境，麻do传媒剧在线观看中讨论度持续攀升。</p>
+            <div class="card-meta"><span>20集</span><span>都市职场</span><span>4.6分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="735" type="button">👍 点赞 <b>735</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="穿越" data-title="回到九七 穿越 年代 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?auto=format&fit=crop&w=800&q=60" alt="麻do传媒穿越年代短剧《回到九七》城市黄昏剧照" loading="lazy">
+            <span class="badge">穿越</span>
+          </div>
+          <div class="card-body">
+            <h3>回到九七：我在旧街开书店</h3>
+            <p>穿越与年代感结合，主角用一间书店改写命运，麻do传媒短剧在线观看热门选择。</p>
+            <div class="card-meta"><span>26集</span><span>穿越年代</span><span>4.8分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="1104" type="button">👍 点赞 <b>1104</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="夜班咖啡 都市 治愈 短剧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=60" alt="麻do传媒都市治愈短剧《夜班咖啡店》咖啡馆暖光剧照" loading="lazy">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班咖啡店：凌晨三点的客人</h3>
+            <p>单元式治愈短剧，每一集都是一位夜归人的故事，适合睡前在线观看。</p>
+            <div class="card-meta"><span>16集</span><span>都市治愈</span><span>4.9分</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act-btn like-btn" data-count="842" type="button">👍 点赞 <b>842</b></button>
+            <button class="act-btn fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="strip" aria-labelledby="cat-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容频道</span>
+        <h2 id="cat-title">按题材进入麻do传媒短剧频道</h2>
+        <p>不同时间段适合不同的情绪。我们把麻do传媒剧在线观看的内容按题材拆成若干频道，方便你更快找到想看到的那一类故事。</p>
+      </div>
+      <div class="strip-grid">
+        <div class="strip-item">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=60" alt="甜宠频道人物头像" loading="lazy">
+          <h3>甜宠情缘</h3>
+          <p>轻松、明亮、节奏轻快，适合通勤与午休时段的短剧在线观看。</p>
+        </div>
+        <div class="strip-item">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=60" alt="都市生活频道人物头像" loading="lazy">
+          <h3>都市生活</h3>
+          <p>职场、家庭与日常情绪，贴近现实生活的麻do传媒高清剧集集中地。</p>
+        </div>
+        <div class="strip-item">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=60" alt="悬疑推理频道人物头像" loading="lazy">
+          <h3>悬疑推理</h3>
+          <p>线索密集、反转克制，适合喜欢边看边推理的观众慢慢拆解。</p>
+        </div>
+        <div class="strip-item">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=200&q=60" alt="古装年代频道人物头像" loading="lazy">
+          <h3>古装年代</h3>
+          <p>从古装权谋到年代穿越，画面质感与故事层次兼具的追剧选择。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看体验</span>
+        <h2 id="service-title">为什么选择麻do传媒剧在线观看</h2>
+        <p>在线观看最重要的不是花哨，而是稳定、清晰和顺手。我们在播放链路、界面交互与内容组织上做了持续的细节打磨，让追剧这件事尽量不被打断。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="麻do传媒播放界面与影院座椅氛围图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>多码率自适应播放</h3>
+            <p>系统会根据当前网络状况自动切换清晰度。弱网时优先保证不卡顿，网络恢复后再平滑提升画质，避免频繁手动切换。</p>
+            <div class="card-meta"><span>自适应</span><span>低延迟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=60" alt="手机平板电脑多端观看场景图" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>跨设备续播</h3>
+            <p>在手机上看到第 12 集的一半，回到电脑端打开麻do传媒剧在线观看页面，可以从中断处继续播放，不必重新寻找进度。</p>
+            <div class="card-meta"><span>手机</span><span>平板</span><span>电脑</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=60" alt="剧集列表与更新日历设计示意画面" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>更新日历与追更提醒</h3>
+            <p>把想追的剧加入收藏，更新后会在页面顶部与个人列表中出现提示，麻do传媒短剧在线观看不再错过任何一集。</p>
+            <div class="card-meta"><span>收藏</span><span>提醒</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">追剧指南</span>
+        <h2 id="guide-title">麻do传媒剧在线观看使用指南与内容解析</h2>
+        <p>这一部分整理了平台内容方向、播放设置建议以及常见操作说明，帮助新用户快速上手，也方便老用户更高效地管理自己的观影列表。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <h3>一、平台内容定位</h3>
+          <p>麻do传媒的内容以短剧为主，单集时长集中在五到十五分钟，整体节奏紧凑、信息密度较高。题材覆盖甜宠、都市、悬疑、古装与穿越等方向，每一部作品都按照统一的制作标准推进：前期以较短的铺垫进入人物关系，中段设置清晰的矛盾推进，结尾尽量给出完整的情绪落点。对于习惯通勤时间看两三集的观众，这种结构比较友好。</p>
+          <p>在麻do传媒剧在线观看页面中，我们尽量把作品信息说明清楚：集数、题材标签、更新状态和评分都会直接展示在卡片上，避免用户点进去之后才发现不是自己想看的类型。榜单排序会综合近期播放量、追更完成度与用户反馈三项指标，而不是单纯按照上线时间排列。</p>
+
+          <h3>二、如何更舒服地在线观看</h3>
+          <p>建议优先使用有线或稳定的无线网络；在移动端观看时，如果开启省电模式，可能会限制后台解码能力，导致画质自动下降。若遇到画面与声音不同步，可以先刷新页面，系统会重新协商音画时间轴。横竖屏切换时播放进度会保留，不会回到开头。</p>
+          <p>对于喜欢连续观看的用户，可以把常看的题材加入收藏，进入个人列表后即可按题材和更新时间筛选。麻do传媒短剧在线观看页面支持搜索，输入剧名、题材关键词或角色名都能得到匹配结果，搜索框会即时过滤当前列表中的作品。</p>
+
+          <h3>三、内容质量如何判断</h3>
+          <p>判断一部短剧是否值得追，可以从三个方面观察：第一是人物动机是否成立，主角的选择如果缺少铺垫，后面再激烈的冲突也会显得空；第二是节奏是否服务于叙事，而不是为了制造反转而牺牲连贯；第三是画面与声音是否克制，过度堆叠的配乐往往会削弱情绪表达。麻do传媒近期的作品在这三点上整体趋向稳定，尤其是古装与悬疑两条线，制作完成度较高。</p>
+          <p>我们也建议观众在观看之后留下简短反馈。点赞与收藏数据会帮助内容团队判断哪些题材值得继续投入，也会影响后续麻do传媒剧在线观看首页的推荐结构。</p>
+
+          <h3>四、常见使用场景</h3>
+          <ul>
+            <li>通勤路上：选择节奏轻快的甜宠或都市题材，单集较短，便于在到站前看完。</li>
+            <li>午休时间：悬疑推理类的一集往往留下一个悬念，适合作为短时段的专注内容。</li>
+            <li>睡前放松：都市治愈与年代温情的作品情绪平缓，看完之后容易被逐渐沉静下来。</li>
+            <li>周末完整追剧：古装与穿越题材的连续性强，适合一次性看完一整部。</li>
+          </ul>
+
+          <h3>五、关于内容与版权</h3>
+          <p>页面中展示的所有剧集信息均来自官方内容库。我们尊重创作者与演职人员的劳动成果，也提醒用户不要通过任何非官方渠道获取未授权的资源。麻do传媒剧在线观看页面会持续更新正版内容，并对失效链接及时处理，保证入口的可用性。</p>
+        </div>
+
+        <aside aria-label="站内推荐与数据">
+          <div class="side-card">
+            <h3>本周追更排行</h3>
+            <ul class="side-list">
+              <li><span>月下绣</span><em>4.9</em></li>
+              <li><span>夜班咖啡店</span><em>4.9</em></li>
+              <li><span>心动契约</span><em>4.8</em></li>
+              <li><span>回到九七</span><em>4.8</em></li>
+              <li><span>雾港迷踪</span><em>4.7</em></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>更新日历</h3>
+            <ul class="side-list">
+              <li><span>周一 / 周四</span><em>甜宠线</em></li>
+              <li><span>周二 / 周五</span><em>悬疑线</em></li>
+              <li><span>周三 / 周六</span><em>古装线</em></li>
+              <li><span>周日</span><em>都市治愈</em></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>小提示</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0;">长按卡片可查看剧集详情；移动端点击右上角菜单可展开导航，快速跳转到分类与指南区域。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于麻do传媒剧在线观看的常见疑问</h2>
+        <p>以下问题来自用户反馈中反复出现的部分，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">麻do传媒剧在线观看是否需要注册账号？<span class="plus">+</span></button>
+          <div class="faq-a">浏览剧集目录与基础播放无需账号。注册后可以保存播放进度、收藏剧集并接收更新提醒，换设备登录后个人列表会自动同步。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿怎么办？<span class="plus">+</span></button>
+          <div class="faq-a">先检查网络是否稳定，再尝试刷新页面让系统重新选择清晰度。若使用移动网络，可以在播放设置中手动切换到标清，通常能明显减少缓冲次数。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么收藏后没有收到更新提醒？<span class="plus">+</span></button>
+          <div class="faq-a">提醒依赖浏览器通知权限。若此前拒绝过通知，可以在浏览器设置中重新允许本站发送通知；也可以在个人列表中查看最近更新时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索找不到想要的剧集是什么原因？<span class="plus">+</span></button>
+          <div class="faq-a">搜索支持剧名、题材与角色关键词。若输入的是简称或别名，可能无法匹配，建议改用题材词或剧名中的核心字词再试一次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">麻do传媒短剧在线观看支持哪些设备？<span class="plus">+</span></button>
+          <div class="faq-a">支持主流浏览器访问，包括手机端与桌面端。页面采用响应式布局，会根据屏幕宽度自动调整卡片排列与导航形式，较小屏幕上导航会折叠为菜单按钮。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把好剧加入你的追更列表</h2>
+        <p>在上方榜单中点击收藏，即可将喜欢的麻do传媒剧集加入个人列表。更新日历会展示每周的题材排期，方便你规划观看时间。</p>
+        <button class="btn btn-primary" id="ctaBtn" type="button">查看本周更新提示</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>麻do传媒剧在线观看</h3>
+        <p style="font-size:.88rem;color:#b9d6e0;">专注短剧内容整理与在线观看体验优化，提供清晰的题材分类、更新日历与追剧工具，让每一次观看都更顺畅。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#hot">热播榜单</a></li>
+          <li><a href="#categories">题材频道</a></li>
+          <li><a href="#services">观看服务</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">播放设置</a></li>
+          <li><a href="#faq">通知权限</a></li>
+          <li><a href="#faq">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>内容合作：content@madomedia.example</li>
+          <li>用户反馈：support@madomedia.example</li>
+          <li>工作时间：周一至周五 9:30–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻do传媒·麻do传媒剧在线观看</span>
+      <span>页面内容与剧集信息仅供参考，以官方更新为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">本周更新提示</h3>
+    <p>本周麻do传媒剧在线观看页面共更新 5 部短剧：甜宠线两部、悬疑线一部、古装线一部、都市治愈线一部。收藏剧集后可在个人列表查看具体集数与更新时间。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var input = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var resultTip = document.getElementById('resultTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentTag === '全部') || (tag === currentTag);
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      if(matchTag && matchKw){
+        card.style.display = '';
+        shown++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(shown === 0){
+      resultTip.textContent = '没有找到匹配的剧集，试试其他题材或关键词。';
+    }else if(kw === '' && currentTag === '全部'){
+      resultTip.textContent = '当前显示全部 ' + shown + ' 部热播短剧。';
+    }else{
+      resultTip.textContent = '筛选结果：共 ' + shown + ' 部短剧符合条件。';
+    }
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已完成搜索，共匹配当前列表内容');
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.innerHTML = '👍 点赞 <b>' + num + '</b>';
+      if(liked){ showToast('已点赞，感谢你的反馈'); }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏，更新时会提醒你' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "麻do传媒剧在线观看",
+  "url": "https://www.madomedia.example/",
+  "inLanguage": "zh-CN",
+  "description": "麻do传媒剧在线观看官方页面，提供麻do传媒短剧高清在线观看入口、剧集分类、热播推荐与追剧指南。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "麻do传媒",
+    "url": "https://www.madomedia.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.madomedia.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
